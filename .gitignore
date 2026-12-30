@@ -6,6 +6,9 @@ production/data.csv
 production/data.xlsx
 production/output/
 
+# Generated certificates
+output/
+
 # ------------------ Python Specific ------------------
 # Source: https://github.com/github/gitignore/blob/main/Python.gitignore
 
