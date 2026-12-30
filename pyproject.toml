@@ -1,7 +1,13 @@
 [project]
 name = "python-certificate-generator"
 version = "0.1.0"
-description = "Add your description here"
+description = "Generate Word and PDF certificates from a Word template and a list of names"
 readme = "README.md"
-requires-python = ">=3.14"
-dependencies = []
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = [
+    "docx2pdf>=0.1.8",
+    "docxtpl>=0.20",
+    "openpyxl>=3.1",
+    "pandas>=2.2",
+]
