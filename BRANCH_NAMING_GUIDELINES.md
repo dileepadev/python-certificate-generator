@@ -2,14 +2,13 @@
 
 When creating a new branch, please follow this naming convention to maintain consistency and clarity in communication regarding the nature of changes.
 
-## Protected Branches
+## Protected Branch
 
-These branches are protected and can only be updated by repository administrators. As a contributor, do **not** commit directly to these branches.
+This branch is protected and can only be updated by repository administrators. As a contributor, do **not** commit directly to it.
 
 | Branch Name | Description                                                                            |
 | ----------- | -------------------------------------------------------------------------------------- |
-| `main`      | The stable, production-ready version of the website.                                   |
-| `dev`       | The development branch containing features and bug fixes not yet ready for production. |
+| `main`      | The stable, production-ready version of the project.                                   |
 
 ## Contributing Branches
 

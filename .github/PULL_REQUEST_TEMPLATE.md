@@ -26,7 +26,7 @@ title: "<type>(<branch>): <message> [#issue_number]"
 
 ## 📸 Screenshots
 
-<!-- [OPTIONAL] If UI-related changes were made, include before/after screenshots here. Remove if not applicable.-->
+<!-- [OPTIONAL] If the certificates look different, include before/after screenshots here. Remove if not applicable.-->
 
 ## ✅ Checklist
 
@@ -45,11 +45,9 @@ title: "<type>(<branch>): <message> [#issue_number]"
 
 <!-- example:
 - [ ] I've tested the changes where applicable:
-  - [ ] Screen sizes (mobile/tablet/desktop)
-  - [ ] Browsers (Chrome/Firefox/Safari/etc.)
-  - [ ] Devices (iPhone/Android/Laptop/etc.)
+  - [ ] `uv run pytest` and `uv run ruff check .`
+  - [ ] PDF engines (MS Word/LibreOffice)
   - [ ] Operating Systems (Windows/macOS/Linux)
-  - [ ] Theme modes (Dark mode / Light mode)
 -->
 
 ## 💬 Additional Comments

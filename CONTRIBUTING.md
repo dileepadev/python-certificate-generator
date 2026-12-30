@@ -22,6 +22,8 @@ Thank you for your interest in contributing to [python-certificate-generator](ht
    git checkout -b your-branch-name
    ```
 
+To run the project and its checks, see [Development](README.md#development) in the README.
+
 4. **Make changes and commit**  
    Make your changes and commit them with a descriptive commit message. Follow the [commit message guidelines](COMMIT_MESSAGE_GUIDELINES.md).
 
@@ -62,7 +64,6 @@ Thank you for your interest in contributing to [python-certificate-generator](ht
       - [PULL_REQUEST_TEMPLATE.md](./.github/PULL_REQUEST_TEMPLATE.md) - Template for pull request submissions
     - [BRANCH_NAMING_GUIDELINES.md](./BRANCH_NAMING_GUIDELINES.md) - Branch naming rules
     - [CHANGELOG.md](./CHANGELOG.md) - Record of project changes
-    - [CITATION.cff](./CITATION.cff) - Standardized citation information for the repository
     - [CODE_OF_CONDUCT.md](./CODE_OF_CONDUCT.md) - Contributor behavior guidelines
     - [COMMIT_MESSAGE_GUIDELINES.md](./COMMIT_MESSAGE_GUIDELINES.md) - Rules for writing commit messages
     - [CONTRIBUTING.md](./CONTRIBUTING.md) - How to contribute to the project
