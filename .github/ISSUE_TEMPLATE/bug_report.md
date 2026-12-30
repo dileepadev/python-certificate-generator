@@ -17,10 +17,9 @@ assignees: "dileepadev"
 <!-- [REQUIRED] List the steps to reproduce the bug. -->
 
 <!-- example:
-1. Go to '...'
-2. Click on '...'
-3. Scroll down to '...'
-4. See error
+1. Put '...' in the data file
+2. Run '...'
+3. See error
 -->
 
 ### ✅ Expected Behavior
@@ -41,10 +40,9 @@ assignees: "dileepadev"
 
 <!-- example:
 - 🖥️ OS: [e.g. Windows, macOS, Linux]
-- 🌐 Browser: [e.g. Chrome, Firefox, Safari]
-- 📱 Device: [e.g., iPhone6, Laptop]
-- 📦 Version: [e.g. 22]
-- 🌈 Theme: [e.g. Dark mode, Light mode]
+- 🐍 Python: [e.g. 3.14]
+- 📄 PDF engine: [e.g. MS Word, LibreOffice]
+- 📦 Version: [e.g. 0.1.0]
 -->
 
 ### 🔗 Related Issues or PRs
